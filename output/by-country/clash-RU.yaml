@@ -6,32 +6,32 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 185.178.208.167
+  server: 168.113.137.79
   port: 443
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: bioton-trade.ru
+  servername: ridge79.nookandladle.xyz
   network: ws
   ws-opts:
-    path: /session-ws
+    path: /api/ridge/r79-nl
     headers:
-      Host: fade.api.14887277.xyz
+      Host: 168.113.137.79
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 185.86.147.158
+  server: 95.129.232.184
   port: 443
-  uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
+  uuid: 749f5705-2df3-4c3f-aee4-16dbf9c9d42e
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: portal.rerowros.ru
+  servername: global.prem-ai.shop
   network: ws
   ws-opts:
-    path: /rgws?x=varris2
+    path: /gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444
     headers:
-      Host: portal.rerowros.ru
+      Host: global.prem-ai.shop
 proxy-groups:
 - name: PROXIES
   type: select
