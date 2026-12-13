@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 168.113.137.79
+  server: ridge79.nookandladle.xyz
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
@@ -17,21 +17,28 @@ proxies:
   ws-opts:
     path: /api/ridge/r79-nl
     headers:
-      Host: 168.113.137.79
+      Host: ridge79.nookandladle.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 95.129.232.184
+  server: journal14.pocketfern.top
   port: 443
-  uuid: 749f5705-2df3-4c3f-aee4-16dbf9c9d42e
+  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: global.prem-ai.shop
+  servername: journal14.pocketfern.top
   network: ws
   ws-opts:
-    path: /gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444
+    path: /api/editions/j14-de
     headers:
-      Host: global.prem-ai.shop
+      Host: journal14.pocketfern.top
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
