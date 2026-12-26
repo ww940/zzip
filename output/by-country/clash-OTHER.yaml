@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 172.67.74.177
+  server: 104.16.180.112
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,35 +20,35 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 104.17.145.43
-  port: 8443
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: uk.safebridge.ir
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /u7HtaBd
     headers:
-      Host: uk.safebridge.ir
+      Host: shazam.wbciran.com
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 104.17.136.107
+  server: 104.16.231.132
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: xx.jimobenpao.com
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: www.hltv.org
+  server: 104.21.90.210
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -61,6 +61,22 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 05 - xiaohe
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
   server: 104.17.70.206
   port: 8443
@@ -71,26 +87,12 @@ proxies:
   servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 06 - xiaohe
-  type: vless
-  server: 104.25.240.209
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 07 - xiaohe
   type: vless
-  server: www.garmin.com
+  server: icook.hk
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
