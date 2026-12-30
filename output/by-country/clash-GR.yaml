@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.47.179.17
 - name: 🇬🇷 GR 05 - xiaohe
   type: vmess
   server: 82.47.179.17
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.179.17
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
